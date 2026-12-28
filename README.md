@@ -63,7 +63,7 @@ Por debajo de 2 veces es señal de alerta. Si además solo se coloca el 60% del 
 
 Con una **duración modificada de 3.68 años**, si las tasas suben 1 punto el precio cae cerca de 3.7%.
 
-![Precio vs tasa](graficas/precio_vs_tasa.png)
+<img width="817" height="540" alt="image" src="https://github.com/user-attachments/assets/3b449646-704a-49a8-9cad-8b419f97c066" />
 
 ### Riesgo de tasa: VaR y ES a 1 año
 
@@ -78,7 +78,8 @@ Simulé 10,000 escenarios de cambios de tasa con dos supuestos: distribución no
 
 Al 99%, suponer normalidad subestima la pérdida en los años extremos.
 
-![Riesgo de tasa](graficas/riesgo_tasa.png)
+<img width="817" height="540" alt="image" src="https://github.com/user-attachments/assets/70975d53-33e1-443a-9615-6a2da5e74af8" />
+
 
 ### Riesgo de impago
 
@@ -88,7 +89,8 @@ Al 99%, suponer normalidad subestima la pérdida en los años extremos.
 
 La pérdida esperada es baja porque el impago es poco probable, pero cuando ocurre la pérdida es grande. Por eso el ES describe mejor este riesgo que el VaR.
 
-![Pérdida por impago](graficas/perdida_impago.png)
+<img width="817" height="540" alt="image" src="https://github.com/user-attachments/assets/4450bec6-fbe9-45dc-9dee-db7457dcb43e" />
+
 
 ### ¿Paga bien el riesgo? Ratio de Sharpe
 
