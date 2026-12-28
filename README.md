@@ -31,8 +31,6 @@ Estructuración y análisis de riesgo de un programa de bonos corporativos hipot
 
 El margen sale del promedio de cuatro emisiones comparables **hipotéticas** con calificaciones entre A- y A+.
 
-![Margen de comparables](graficas/comparables.png)
-
 ---
 
 ## Parte A: la empresa
