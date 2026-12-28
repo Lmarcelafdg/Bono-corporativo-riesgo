@@ -142,9 +142,8 @@ Tasas +3 puntos, EBITDA en el escenario malo y probabilidad de impago triplicada
 ## Cómo reproducirlo
 
 1. Clona o descarga este repositorio.
-2. Abre `bono_corporativo_completo.R` en RStudio.
-3. Corre el script completo, desde arriba. Solo usa R base, sin paquetes adicionales.
-4. Las gráficas se guardan en `graficas/` y las tablas en `resultados/`.
+2. Corre el script completo, desde arriba. Solo usa R base, sin paquetes adicionales.
+3. Las gráficas se guardan en `graficas/` y las tablas en `resultados/`.
 
 Para cambiar un supuesto, modifica el bloque 1 y vuelve a correr todo.
 
